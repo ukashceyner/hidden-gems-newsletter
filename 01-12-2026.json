@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-11-25T23:35:29Z",
+    "stars": 11159,
+    "name": "trustno1-coder/VIctory-NVIDIA",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+    "lang": "Rust",
+    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included."
+  },
+  {
+    "createdAt": "2026-11-25T07:28:51Z",
+    "stars": 4394,
+    "name": "alesha-pro/llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "lang": "Assembly",
+    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
+  },
+  {
+    "createdAt": "2026-11-25T17:29:48Z",
+    "stars": 4355,
+    "name": "Reukix/Reloc",
+    "url": "https://github.com/Reukix/Reloc",
+    "lang": "Swift",
+    "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+  },
+  {
+    "createdAt": "2026-11-25T10:35:45Z",
+    "stars": 4345,
+    "name": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame",
+    "lang": "TypeScript",
+    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+  },
+  {
+    "createdAt": "2026-11-26T17:53:07Z",
+    "stars": 3415,
+    "name": "gary23w/f-ck_data_brokers",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "lang": "Python",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+  },
+  {
+    "createdAt": "2026-11-24T18:02:37Z",
+    "stars": 3393,
+    "name": "fxceless/victory-fork",
+    "url": "https://github.com/fxceless/victory-fork",
+    "lang": "Rust",
+    "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
+  },
+  {
+    "createdAt": "2026-11-27T20:42:34Z",
+    "stars": 2540,
+    "name": "QuixiAI/nvdriver",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-26T21:26:45Z",
+    "stars": 2149,
+    "name": "readmet3xt-lab/foxhound",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "lang": "Rust",
+    "desc": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title."
+  },
+  {
+    "createdAt": "2026-11-27T15:24:42Z",
+    "stars": 2139,
+    "name": "Leaf82770/windows-mica-backdrop-customizer",
+    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+    "lang": "C#",
+    "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+  },
+  {
+    "createdAt": "2026-11-27T15:09:07Z",
+    "stars": 2117,
+    "name": "quartzdev666/windows-pdf-editor",
+    "url": "https://github.com/quartzdev666/windows-pdf-editor",
+    "lang": "Python",
+    "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
+  },
+  {
+    "createdAt": "2026-11-27T15:16:16Z",
+    "stars": 2039,
+    "name": "hollow-445/windows-keyboard-manager",
+    "url": "https://github.com/hollow-445/windows-keyboard-manager",
+    "lang": "Haskell",
+    "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions."
+  },
+  {
+    "createdAt": "2026-11-27T15:36:56Z",
+    "stars": 2020,
+    "name": "Quill400/windows-image-viewer",
+    "url": "https://github.com/Quill400/windows-image-viewer",
+    "lang": "C++",
+    "desc": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback."
+  },
+  {
+    "createdAt": "2026-11-27T15:27:54Z",
+    "stars": 1987,
+    "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "lang": "C++",
+    "desc": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers."
+  },
+  {
+    "createdAt": "2026-11-24T09:36:26Z",
+    "stars": 1982,
+    "name": "ZigZagBoi1/ScarlettPort",
+    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "lang": "Rust",
+    "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files."
+  },
+  {
+    "createdAt": "2026-11-27T15:22:34Z",
+    "stars": 1950,
+    "name": "riveran0226/windows-explorer-blur-mica",
+    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+    "lang": "C++",
+    "desc": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects."
+  },
+  {
+    "createdAt": "2026-11-27T15:39:05Z",
+    "stars": 1788,
+    "name": "nocta1554/windows-video-downloader-gui",
+    "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+    "lang": "C++",
+    "desc": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp."
+  },
+  {
+    "createdAt": "2026-11-27T15:11:59Z",
+    "stars": 1784,
+    "name": "Loris-593/notebook-fan-control-windows",
+    "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+    "lang": "C#",
+    "desc": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management."
+  },
+  {
+    "createdAt": "2026-11-27T15:34:01Z",
+    "stars": 1698,
+    "name": "leaf7684/windows-modern-media-player",
+    "url": "https://github.com/leaf7684/windows-modern-media-player",
+    "lang": "C#",
+    "desc": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture."
+  },
+  {
+    "createdAt": "2026-11-27T15:17:56Z",
+    "stars": 1686,
+    "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+    "lang": "C++",
+    "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
+  },
+  {
+    "createdAt": "2026-11-27T15:10:30Z",
+    "stars": 1685,
+    "name": "Ash793318/windows-hardware-monitor",
+    "url": "https://github.com/Ash793318/windows-hardware-monitor",
+    "lang": "C#",
+    "desc": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance."
+  },
+  {
+    "createdAt": "2026-11-26T17:28:47Z",
+    "stars": 1604,
+    "name": "sol1560/Captae",
+    "url": "https://github.com/sol1560/Captae",
+    "lang": "Rust",
+    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+    "createdAt": "2026-11-26T17:00:03Z",
+    "stars": 1362,
+    "name": "beautifulrem/tdl-next",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "lang": "Rust",
+    "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+  },
+  {
+    "createdAt": "2026-11-25T20:42:55Z",
+    "stars": 1249,
+    "name": "lsernau/grh-lean",
+    "url": "https://github.com/lsernau/grh-lean",
+    "lang": "Lean",
+    "desc": "A short Lean 4 proof of the Generalized Riemann Hypothesis"
+  },
+  {
+    "createdAt": "2026-11-28T10:38:22Z",
+    "stars": 1245,
+    "name": "Nwflower/Reims-Go",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "lang": "Go",
+    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+  },
+  {
+    "createdAt": "2026-11-26T08:48:31Z",
+    "stars": 1228,
+    "name": "DoubleGhosty/cool_fox",
+    "url": "https://github.com/DoubleGhosty/cool_fox",
+    "lang": "Rust",
+    "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
+  },
+  {
+    "createdAt": "2026-11-24T05:08:10Z",
+    "stars": 1123,
+    "name": "linjiejim/ohmwork",
+    "url": "https://github.com/linjiejim/ohmwork",
+    "lang": "TypeScript",
+    "desc": "交互式电子电路学堂：用可以动手拨弄的仿真学电路"
+  },
+  {
+    "createdAt": "2026-11-29T11:15:25Z",
+    "stars": 1115,
+    "name": "Kite725/doom-engine-windows",
+    "url": "https://github.com/Kite725/doom-engine-windows",
+    "lang": "C++",
+    "desc": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support."
+  },
+  {
+    "createdAt": "2026-11-29T10:47:08Z",
+    "stars": 1109,
+    "name": "elkar84/openxcom-windows-strategy-game",
+    "url": "https://github.com/elkar84/openxcom-windows-strategy-game",
+    "lang": "C++",
+    "desc": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support."
+  },
+  {
+    "createdAt": "2026-11-29T09:54:36Z",
+    "stars": 1109,
+    "name": "Forge2104/subnautica-multiplayer-mod",
+    "url": "https://github.com/Forge2104/subnautica-multiplayer-mod",
+    "lang": "C#",
+    "desc": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows."
+  },
+  {
+    "createdAt": "2026-11-29T10:12:21Z",
+    "stars": 1100,
+    "name": "Delta-0126/unity-game-modding-framework",
+    "url": "https://github.com/Delta-0126/unity-game-modding-framework",
+    "lang": "C#",
+    "desc": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows."
+  },
+  {
+    "createdAt": "2026-11-29T09:31:57Z",
+    "stars": 1097,
+    "name": "raven8546/directdraw-compatibility-wrapper",
+    "url": "https://github.com/raven8546/directdraw-compatibility-wrapper",
+    "lang": "C",
+    "desc": "Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility, adds windowed mode, upscaling and OpenGL rendering."
+  },
+  {
+    "createdAt": "2026-11-29T12:01:56Z",
+    "stars": 1095,
+    "name": "rowanbyte83/windows-volume-mixer",
+    "url": "https://github.com/rowanbyte83/windows-volume-mixer",
+    "lang": "C#",
+    "desc": "Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings."
+  },
+  {
+    "createdAt": "2026-11-29T09:36:49Z",
+    "stars": 1092,
+    "name": "Ivory-73/cyberpunk-2077-modding-framework",
+    "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+    "lang": "C++",
+    "desc": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization."
+  },
+  {
+    "createdAt": "2026-11-29T10:55:34Z",
+    "stars": 1092,
+    "name": "Willow-01409/windows-handheld-gaming-companion",
+    "url": "https://github.com/Willow-01409/windows-handheld-gaming-companion",
+    "lang": "C#",
+    "desc": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools."
+  },
+  {
+    "createdAt": "2026-11-29T11:12:51Z",
+    "stars": 1091,
+    "name": "wispbyte-28/mesh-network-vpn-windows",
+    "url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+    "lang": "C++",
+    "desc": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity."
+  },
+  {
+    "createdAt": "2026-11-29T11:23:02Z",
+    "stars": 1091,
+    "name": "peak21/openttd-transport-tycoon-simulation",
+    "url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
+    "lang": "C++",
+    "desc": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft."
+  },
+  {
+    "createdAt": "2026-11-29T11:10:51Z",
+    "stars": 1090,
+    "name": "quartzdev-13/universal-rgb-controller",
+    "url": "https://github.com/quartzdev-13/universal-rgb-controller",
+    "lang": "C++",
+    "desc": "Free open-source RGB controller for Windows. Manage PC lighting, RGB devices, colors, effects and profiles in one app."
+  },
+  {
+    "createdAt": "2026-11-29T11:43:15Z",
+    "stars": 1090,
+    "name": "willowlab1083/roblox-enhanced-launcher",
+    "url": "https://github.com/willowlab1083/roblox-enhanced-launcher",
+    "lang": "C#",
+    "desc": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more."
+  },
+  {
+    "createdAt": "2026-11-29T10:10:16Z",
+    "stars": 1089,
+    "name": "indigo621/kerbal-mod-manager",
+    "url": "https://github.com/indigo621/kerbal-mod-manager",
+    "lang": "C#",
+    "desc": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates."
+  },
+  {
+    "createdAt": "2026-11-29T10:51:21Z",
+    "stars": 1088,
+    "name": "Moth34342/openjk-star-wars-jedi-engine",
+    "url": "https://github.com/Moth34342/openjk-star-wars-jedi-engine",
+    "lang": "C++",
+    "desc": "Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS"
+  },
+  {
+    "createdAt": "2026-11-29T10:57:52Z",
+    "stars": 1087,
+    "name": "elkar116/windows-gamepad-xinput-emulator",
+    "url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+    "lang": "C#",
+    "desc": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput."
+  },
+  {
+    "createdAt": "2026-11-29T10:04:20Z",
+    "stars": 1086,
+    "name": "Orixnova0688/terraria-mod-loader-windows",
+    "url": "https://github.com/Orixnova0688/terraria-mod-loader-windows",
+    "lang": "C#",
+    "desc": "Free open-source Terraria mod loader and modding API for Windows with multiplayer support and Steam integration."
+  },
+  {
+    "createdAt": "2026-11-29T09:35:10Z",
+    "stars": 1085,
+    "name": "jadepixel6865/unreal-engine-vr-mod",
+    "url": "https://github.com/jadepixel6865/unreal-engine-vr-mod",
+    "lang": "C++",
+    "desc": "Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereoscopic 3D"
+  },
+  {
+    "createdAt": "2026-11-29T11:57:27Z",
+    "stars": 1084,
+    "name": "zephyr-85/windows-dlss-fsr-xess-manager",
+    "url": "https://github.com/zephyr-85/windows-dlss-fsr-xess-manager",
+    "lang": "C#",
+    "desc": "Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs."
+  },
+  {
+    "createdAt": "2026-11-29T11:55:07Z",
+    "stars": 1081,
+    "name": "xeno131747/unreal-engine-archive-explorer",
+    "url": "https://github.com/xeno131747/unreal-engine-archive-explorer",
+    "lang": "C#",
+    "desc": "Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures."
+  },
+  {
+    "createdAt": "2026-11-29T09:14:44Z",
+    "stars": 1081,
+    "name": "Soren6346/gta4-complete-edition-fixes",
+    "url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+    "lang": "Assembly",
+    "desc": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from Liberty City on Windows."
+  },
+  {
+    "createdAt": "2026-11-29T09:57:02Z",
+    "stars": 1081,
+    "name": "teakcode837/skyrim-together-multiplayer",
+    "url": "https://github.com/teakcode837/skyrim-together-multiplayer",
+    "lang": "C++",
+    "desc": "Free open-source Skyrim multiplayer mod for Windows | Play Skyrim Special Edition online with friends"
+  },
+  {
+    "createdAt": "2026-11-29T12:03:33Z",
+    "stars": 1081,
+    "name": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+    "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+    "lang": "C++",
+    "desc": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit."
+  },
+  {
+    "createdAt": "2026-11-29T10:08:11Z",
+    "stars": 1080,
+    "name": "Luna44493/dwarf-fortress-tools",
+    "url": "https://github.com/Luna44493/dwarf-fortress-tools",
+    "lang": "C++",
+    "desc": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts."
+  },
+  {
+    "createdAt": "2026-11-29T11:51:24Z",
+    "stars": 1080,
+    "name": "umbra527/windows-multi-store-game-launcher",
+    "url": "https://github.com/umbra527/windows-multi-store-game-launcher",
+    "lang": "TypeScript",
+    "desc": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app."
+  }
+]
