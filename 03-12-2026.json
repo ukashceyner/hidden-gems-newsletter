@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-11-27T20:42:34Z",
+    "stars": 6252,
+    "name": "QuixiAI/nvdriver",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-02T18:09:07Z",
+    "stars": 4581,
+    "name": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "lang": "Rust",
+    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+  },
+  {
+    "createdAt": "2026-11-26T17:53:07Z",
+    "stars": 4345,
+    "name": "gary23w/f-ck_data_brokers",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "lang": "Python",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+  },
+  {
+    "createdAt": "2026-11-26T21:26:45Z",
+    "stars": 3393,
+    "name": "readmet3xt-lab/foxhound",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "lang": "Rust",
+    "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files."
+  },
+  {
+    "createdAt": "2026-12-02T08:36:55Z",
+    "stars": 2086,
+    "name": "mxhm11cr/WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+  },
+  {
+    "createdAt": "2026-11-28T10:38:22Z",
+    "stars": 2009,
+    "name": "Nwflower/Reims-Go",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "lang": "Go",
+    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+  },
+  {
+    "createdAt": "2026-11-26T17:00:03Z",
+    "stars": 1855,
+    "name": "beautifulrem/tdl-next",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "lang": "Rust",
+    "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+  },
+  {
+    "createdAt": "2026-11-26T17:28:47Z",
+    "stars": 1826,
+    "name": "sol1560/Captae",
+    "url": "https://github.com/sol1560/Captae",
+    "lang": "Rust",
+    "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+    "createdAt": "2026-11-28T02:16:43Z",
+    "stars": 1823,
+    "name": "lobomfz/VIctory-xmem",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-30T16:12:36Z",
+    "stars": 1160,
+    "name": "Wangdev0/ebti",
+    "url": "https://github.com/Wangdev0/ebti",
+    "lang": "TypeScript",
+    "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+  },
+  {
+    "createdAt": "2026-11-27T09:15:43Z",
+    "stars": 1155,
+    "name": "gokayfem/glsl-studies",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "lang": "GLSL",
+    "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+  },
+  {
+    "createdAt": "2026-11-27T02:41:47Z",
+    "stars": 1151,
+    "name": "ZiZc3/VI-Patch",
+    "url": "https://github.com/ZiZc3/VI-Patch",
+    "lang": "C",
+    "desc": "VI patches for PS5"
+  },
+  {
+    "createdAt": "2026-11-27T13:53:26Z",
+    "stars": 1099,
+    "name": "eikkapine/jaxe",
+    "url": "https://github.com/eikkapine/jaxe",
+    "lang": "Rust",
+    "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0."
+  },
+  {
+    "createdAt": "2026-12-01T11:45:03Z",
+    "stars": 1077,
+    "name": "paipiange/uncensored-nsfw-ai-zh",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "lang": "HTML",
+    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
+    "createdAt": "2026-11-30T01:52:39Z",
+    "stars": 1042,
+    "name": "EchoStretch/kstuff-ng",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "lang": "C",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-27T01:11:31Z",
+    "stars": 946,
+    "name": "dazacode/vilauncher",
+    "url": "https://github.com/dazacode/vilauncher",
+    "lang": "Rust",
+    "desc": "VILauncher: install, update and play community game projects. You bring your own game build."
+  },
+  {
+    "createdAt": "2026-11-30T07:59:14Z",
+    "stars": 831,
+    "name": "antfu/img-auto-parallax",
+    "url": "https://github.com/antfu/img-auto-parallax",
+    "lang": "TypeScript",
+    "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device."
+  },
+  {
+    "createdAt": "2026-11-29T19:24:32Z",
+    "stars": 801,
+    "name": "wespreadjam/openaeo",
+    "url": "https://github.com/wespreadjam/openaeo",
+    "lang": "Python",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-26T23:46:06Z",
+    "stars": 798,
+    "name": "sherwinvishesh/clara",
+    "url": "https://github.com/sherwinvishesh/clara",
+    "lang": "TypeScript",
+    "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP."
+  },
+  {
+    "createdAt": "2026-11-30T11:52:19Z",
+    "stars": 767,
+    "name": "Futureppo/fuck_baidunetdisk",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "lang": "Go",
+    "desc": "去你妈的限速，百度网盘不限速下载！"
+  },
+  {
+    "createdAt": "2026-11-30T05:06:40Z",
+    "stars": 730,
+    "name": "finiteloop/truss",
+    "url": "https://github.com/finiteloop/truss",
+    "lang": "Rust",
+    "desc": "Truss is a programming language designed for agent-written software"
+  },
+  {
+    "createdAt": "2026-11-26T08:38:39Z",
+    "stars": 708,
+    "name": "HSgod/ps5-fpsunlocker-gta6",
+    "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+    "lang": "C",
+    "desc": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]"
+  },
+  {
+    "createdAt": "2026-11-27T20:34:18Z",
+    "stars": 691,
+    "name": "ReTerryDavis/ReVIctory",
+    "url": "https://github.com/ReTerryDavis/ReVIctory",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-26T10:17:03Z",
+    "stars": 663,
+    "name": "Robbyant/lingbot-map-v2",
+    "url": "https://github.com/Robbyant/lingbot-map-v2",
+    "lang": "Python",
+    "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction"
+  },
+  {
+    "createdAt": "2026-11-27T16:43:35Z",
+    "stars": 648,
+    "name": "Root0ne/gguf-radar",
+    "url": "https://github.com/Root0ne/gguf-radar",
+    "lang": "Python",
+    "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files."
+  },
+  {
+    "createdAt": "2026-11-26T08:04:30Z",
+    "stars": 645,
+    "name": "Fanch-hui/agy-lab",
+    "url": "https://github.com/Fanch-hui/agy-lab",
+    "lang": "JavaScript",
+    "desc": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration."
+  },
+  {
+    "createdAt": "2026-11-29T19:24:44Z",
+    "stars": 583,
+    "name": "Danil0v3s/ui-catalogue",
+    "url": "https://github.com/Danil0v3s/ui-catalogue",
+    "lang": "HTML",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-29T15:09:21Z",
+    "stars": 580,
+    "name": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted",
+    "lang": "JavaScript",
+    "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server."
+  },
+  {
+    "createdAt": "2026-11-27T22:17:06Z",
+    "stars": 563,
+    "name": "firecrawl/yoji",
+    "url": "https://github.com/firecrawl/yoji",
+    "lang": "TypeScript",
+    "desc": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters."
+  },
+  {
+    "createdAt": "2026-11-26T13:54:20Z",
+    "stars": 558,
+    "name": "0x1A6C1A9Y/focus-clock",
+    "url": "https://github.com/0x1A6C1A9Y/focus-clock",
+    "lang": "HTML",
+    "desc": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois."
+  },
+  {
+    "createdAt": "2026-11-26T08:03:46Z",
+    "stars": 554,
+    "name": "DimitriFourny/fast-decomp",
+    "url": "https://github.com/DimitriFourny/fast-decomp",
+    "lang": "Rust",
+    "desc": "Ultrafast x86-64 decompiler"
+  },
+  {
+    "createdAt": "2026-11-28T09:44:59Z",
+    "stars": 549,
+    "name": "DEEIX-AI/cpui",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "lang": "Rust",
+    "desc": "Native desktop apps in Rust, rendered on the CPU."
+  },
+  {
+    "createdAt": "2026-11-28T02:11:59Z",
+    "stars": 548,
+    "name": "forguse/ref-to-pptx-skill",
+    "url": "https://github.com/forguse/ref-to-pptx-skill",
+    "lang": "Python",
+    "desc": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill"
+  },
+  {
+    "createdAt": "2026-11-28T18:09:03Z",
+    "stars": 523,
+    "name": "tshadofr/Leila",
+    "url": "https://github.com/tshadofr/Leila",
+    "lang": "TypeScript",
+    "desc": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
+  },
+  {
+    "createdAt": "2026-11-28T18:11:52Z",
+    "stars": 519,
+    "name": "nullmoth/daisy",
+    "url": "https://github.com/nullmoth/daisy",
+    "lang": "C",
+    "desc": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source."
+  },
+  {
+    "createdAt": "2026-11-30T13:16:58Z",
+    "stars": 516,
+    "name": "LumineResearch/Lumine2",
+    "url": "https://github.com/LumineResearch/Lumine2",
+    "lang": "Python",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-30T23:33:35Z",
+    "stars": 513,
+    "name": "NebuSec/ArtexPot",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "lang": "Python",
+    "desc": "Honeypots that hack the hacking agent back"
+  },
+  {
+    "createdAt": "2026-11-26T21:11:26Z",
+    "stars": 505,
+    "name": "Keel62155/VIctoryUnified",
+    "url": "https://github.com/Keel62155/VIctoryUnified",
+    "lang": "Rust",
+    "desc": "An enhanced fork of VIctory, combining performance optimizations, improved NVIDIA compatibility, advanced shader translation, and rendering fixes from multiple community projects."
+  },
+  {
+    "createdAt": "2026-11-29T16:33:46Z",
+    "stars": 501,
+    "name": "Lilpez/LPZ-Framegen",
+    "url": "https://github.com/Lilpez/LPZ-Framegen",
+    "lang": "C",
+    "desc": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!"
+  },
+  {
+    "createdAt": "2026-11-29T15:07:54Z",
+    "stars": 485,
+    "name": "Swordpdf/ps5-mvfg",
+    "url": "https://github.com/Swordpdf/ps5-mvfg",
+    "lang": "C",
+    "desc": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)"
+  },
+  {
+    "createdAt": "2026-11-27T17:34:40Z",
+    "stars": 472,
+    "name": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "lang": "JavaScript",
+    "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
+  },
+  {
+    "createdAt": "2026-11-27T22:52:49Z",
+    "stars": 465,
+    "name": "vix0e0e/VIctory-LITE",
+    "url": "https://github.com/vix0e0e/VIctory-LITE",
+    "lang": "Rust",
+    "desc": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)"
+  },
+  {
+    "createdAt": "2026-11-30T16:18:53Z",
+    "stars": 454,
+    "name": "3kh0/portal-2",
+    "url": "https://github.com/3kh0/portal-2",
+    "lang": "C++",
+    "desc": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine."
+  },
+  {
+    "createdAt": "2026-11-26T09:44:40Z",
+    "stars": 453,
+    "name": "guanmo-ai/ui-moments",
+    "url": "https://github.com/guanmo-ai/ui-moments",
+    "lang": "JavaScript",
+    "desc": "A hands-on gallery of interactive UI and motion"
+  },
+  {
+    "createdAt": "2026-11-28T05:15:35Z",
+    "stars": 442,
+    "name": "RParagon/Launcher-do-rafa",
+    "url": "https://github.com/RParagon/Launcher-do-rafa",
+    "lang": "Rust",
+    "desc": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo."
+  },
+  {
+    "createdAt": "2026-11-29T06:56:33Z",
+    "stars": 387,
+    "name": "JamesDimachkie/make-the-film",
+    "url": "https://github.com/JamesDimachkie/make-the-film",
+    "lang": "",
+    "desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+  },
+  {
+    "createdAt": "2026-11-28T03:22:29Z",
+    "stars": 380,
+    "name": "itsthecsguy/ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "lang": "Rust",
+    "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses."
+  },
+  {
+    "createdAt": "2026-11-29T05:34:54Z",
+    "stars": 369,
+    "name": "starx237/readable-ai-writing",
+    "url": "https://github.com/starx237/readable-ai-writing",
+    "lang": "",
+    "desc": "解决 GPT 不说人话问题的强效 prompt"
+  },
+  {
+    "createdAt": "2026-11-30T08:33:53Z",
+    "stars": 367,
+    "name": "dqev/rustorizer",
+    "url": "https://github.com/dqev/rustorizer",
+    "lang": "Rust",
+    "desc": "Rust based PNG to SVG Vectorizer "
+  },
+  {
+    "createdAt": "2026-12-02T22:51:25Z",
+    "stars": 361,
+    "name": "Kenzamn/lily",
+    "url": "https://github.com/Kenzamn/lily",
+    "lang": "HTML",
+    "desc": ""
+  }
+]
