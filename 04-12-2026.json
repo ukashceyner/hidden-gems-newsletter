@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-11-27T20:42:34Z",
+    "stars": 6475,
+    "name": "nvdriver/nvdriver",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-02T18:09:07Z",
+    "stars": 6446,
+    "name": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "lang": "Rust",
+    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+  },
+  {
+    "createdAt": "2026-12-02T08:36:55Z",
+    "stars": 2681,
+    "name": "mxhm11cr/WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "lang": "C++",
+    "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+  },
+  {
+    "createdAt": "2026-11-28T10:38:22Z",
+    "stars": 2177,
+    "name": "Nwflower/Reims-Go",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "lang": "Go",
+    "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+  },
+  {
+    "createdAt": "2026-11-28T02:16:43Z",
+    "stars": 1956,
+    "name": "lobomfz/VIctory-xmem",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-27T09:15:43Z",
+    "stars": 1171,
+    "name": "gokayfem/glsl-studies",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "lang": "GLSL",
+    "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+  },
+  {
+    "createdAt": "2026-12-01T11:45:03Z",
+    "stars": 1171,
+    "name": "paipiange/uncensored-nsfw-ai-zh",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "lang": "HTML",
+    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+  },
+  {
+    "createdAt": "2026-11-27T02:41:47Z",
+    "stars": 1161,
+    "name": "ZiZc3/VI-Patch",
+    "url": "https://github.com/ZiZc3/VI-Patch",
+    "lang": "C",
+    "desc": "VI patches for PS5"
+  },
+  {
+    "createdAt": "2026-11-30T16:12:36Z",
+    "stars": 1159,
+    "name": "Wangdev0/ebti",
+    "url": "https://github.com/Wangdev0/ebti",
+    "lang": "TypeScript",
+    "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+  },
+  {
+    "createdAt": "2026-11-27T13:53:26Z",
+    "stars": 1117,
+    "name": "eikkapine/jaxe",
+    "url": "https://github.com/eikkapine/jaxe",
+    "lang": "Rust",
+    "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0."
+  },
+  {
+    "createdAt": "2026-11-30T01:52:39Z",
+    "stars": 1073,
+    "name": "EchoStretch/kstuff-ng",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "lang": "C",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-02T20:52:39Z",
+    "stars": 1024,
+    "name": "luka0x12/Lyra",
+    "url": "https://github.com/luka0x12/Lyra",
+    "lang": "Python",
+    "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+  },
+  {
+    "createdAt": "2026-11-27T01:11:31Z",
+    "stars": 944,
+    "name": "dazacode/vilauncher",
+    "url": "https://github.com/dazacode/vilauncher",
+    "lang": "Rust",
+    "desc": "VILauncher: install, update and play community game projects. You bring your own game build."
+  },
+  {
+    "createdAt": "2026-11-30T11:52:19Z",
+    "stars": 892,
+    "name": "Futureppo/fuck_baidunetdisk",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "lang": "Go",
+    "desc": "去你妈的限速，百度网盘不限速下载！"
+  },
+  {
+    "createdAt": "2026-11-29T19:24:32Z",
+    "stars": 884,
+    "name": "wespreadjam/openaeo",
+    "url": "https://github.com/wespreadjam/openaeo",
+    "lang": "Python",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-30T07:59:14Z",
+    "stars": 867,
+    "name": "antfu/img-auto-parallax",
+    "url": "https://github.com/antfu/img-auto-parallax",
+    "lang": "TypeScript",
+    "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device."
+  },
+  {
+    "createdAt": "2026-11-30T05:06:40Z",
+    "stars": 795,
+    "name": "finiteloop/truss",
+    "url": "https://github.com/finiteloop/truss",
+    "lang": "Rust",
+    "desc": "Truss is a programming language designed for agent-written software"
+  },
+  {
+    "createdAt": "2026-11-27T20:34:18Z",
+    "stars": 774,
+    "name": "ReTerryDavis/ReVIctory",
+    "url": "https://github.com/ReTerryDavis/ReVIctory",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-03T07:05:26Z",
+    "stars": 759,
+    "name": "MiniMax-AI/MiniMax-M4",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "lang": "",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-28T09:44:59Z",
+    "stars": 723,
+    "name": "DEEIX-AI/cpui",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "lang": "Rust",
+    "desc": "Native desktop apps in Rust, rendered on the CPU."
+  },
+  {
+    "createdAt": "2026-11-30T23:33:35Z",
+    "stars": 685,
+    "name": "NebuSec/ArtexPot",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "lang": "Python",
+    "desc": "Honeypots that hack the hacking agent back"
+  },
+  {
+    "createdAt": "2026-11-27T16:43:35Z",
+    "stars": 662,
+    "name": "Root0ne/gguf-radar",
+    "url": "https://github.com/Root0ne/gguf-radar",
+    "lang": "Python",
+    "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files."
+  },
+  {
+    "createdAt": "2026-11-29T15:09:21Z",
+    "stars": 628,
+    "name": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted",
+    "lang": "JavaScript",
+    "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server."
+  },
+  {
+    "createdAt": "2026-11-29T19:24:44Z",
+    "stars": 608,
+    "name": "Danil0v3s/ui-catalogue",
+    "url": "https://github.com/Danil0v3s/ui-catalogue",
+    "lang": "HTML",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-27T22:17:06Z",
+    "stars": 601,
+    "name": "firecrawl/yoji",
+    "url": "https://github.com/firecrawl/yoji",
+    "lang": "TypeScript",
+    "desc": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters."
+  },
+  {
+    "createdAt": "2026-12-03T15:07:52Z",
+    "stars": 598,
+    "name": "RX-003/g1-multiline-research",
+    "url": "https://github.com/RX-003/g1-multiline-research",
+    "lang": "Python",
+    "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
+  },
+  {
+    "createdAt": "2026-11-30T13:16:58Z",
+    "stars": 577,
+    "name": "LumineResearch/Lumine2",
+    "url": "https://github.com/LumineResearch/Lumine2",
+    "lang": "Python",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-28T02:11:59Z",
+    "stars": 554,
+    "name": "forguse/ref-to-pptx-skill",
+    "url": "https://github.com/forguse/ref-to-pptx-skill",
+    "lang": "Python",
+    "desc": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill"
+  },
+  {
+    "createdAt": "2026-11-28T18:11:52Z",
+    "stars": 545,
+    "name": "nullmoth/daisy",
+    "url": "https://github.com/nullmoth/daisy",
+    "lang": "C",
+    "desc": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source."
+  },
+  {
+    "createdAt": "2026-11-28T18:09:03Z",
+    "stars": 533,
+    "name": "tshadofr/Leila",
+    "url": "https://github.com/tshadofr/Leila",
+    "lang": "TypeScript",
+    "desc": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
+  },
+  {
+    "createdAt": "2026-11-29T16:33:46Z",
+    "stars": 522,
+    "name": "Lilpez/LPZ-Framegen",
+    "url": "https://github.com/Lilpez/LPZ-Framegen",
+    "lang": "C",
+    "desc": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!"
+  },
+  {
+    "createdAt": "2026-11-27T17:34:40Z",
+    "stars": 508,
+    "name": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "lang": "JavaScript",
+    "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
+  },
+  {
+    "createdAt": "2026-11-29T15:07:54Z",
+    "stars": 495,
+    "name": "Swordpdf/ps5-mvfg",
+    "url": "https://github.com/Swordpdf/ps5-mvfg",
+    "lang": "C",
+    "desc": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)"
+  },
+  {
+    "createdAt": "2026-11-27T22:52:49Z",
+    "stars": 469,
+    "name": "vix0e0e/VIctory-LITE",
+    "url": "https://github.com/vix0e0e/VIctory-LITE",
+    "lang": "Rust",
+    "desc": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)"
+  },
+  {
+    "createdAt": "2026-11-28T11:45:22Z",
+    "stars": 468,
+    "name": "Henglie/Evihcra",
+    "url": "https://github.com/Henglie/Evihcra",
+    "lang": "C++",
+    "desc": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。"
+  },
+  {
+    "createdAt": "2026-11-30T16:18:53Z",
+    "stars": 467,
+    "name": "3kh0/portal-2",
+    "url": "https://github.com/3kh0/portal-2",
+    "lang": "C++",
+    "desc": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine."
+  },
+  {
+    "createdAt": "2026-11-28T05:15:35Z",
+    "stars": 465,
+    "name": "RParagon/Launcher-do-rafa",
+    "url": "https://github.com/RParagon/Launcher-do-rafa",
+    "lang": "Rust",
+    "desc": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo."
+  },
+  {
+    "createdAt": "2026-12-02T22:51:25Z",
+    "stars": 440,
+    "name": "Kenzamn/lily",
+    "url": "https://github.com/Kenzamn/lily",
+    "lang": "HTML",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-29T06:56:33Z",
+    "stars": 437,
+    "name": "JamesDimachkie/make-the-film",
+    "url": "https://github.com/JamesDimachkie/make-the-film",
+    "lang": "",
+    "desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+  },
+  {
+    "createdAt": "2026-11-29T05:34:54Z",
+    "stars": 391,
+    "name": "starx237/readable-ai-writing",
+    "url": "https://github.com/starx237/readable-ai-writing",
+    "lang": "",
+    "desc": "解决 GPT 不说人话问题的强效 prompt"
+  },
+  {
+    "createdAt": "2026-11-28T03:22:29Z",
+    "stars": 389,
+    "name": "itsthecsguy/ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "lang": "Rust",
+    "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses."
+  },
+  {
+    "createdAt": "2026-11-30T08:33:53Z",
+    "stars": 376,
+    "name": "dqev/rustorizer",
+    "url": "https://github.com/dqev/rustorizer",
+    "lang": "Rust",
+    "desc": "Rust based PNG to SVG Vectorizer "
+  },
+  {
+    "createdAt": "2026-11-27T03:17:58Z",
+    "stars": 358,
+    "name": "Arekejoker/sprite-turntable",
+    "url": "https://github.com/Arekejoker/sprite-turntable",
+    "lang": "Python",
+    "desc": "从一张定妆图制作可拖动旋转的 360° 角色转台，包含 72 帧透明素材、制作流程和离线展示页。"
+  },
+  {
+    "createdAt": "2026-11-27T18:33:39Z",
+    "stars": 356,
+    "name": "superultrainc/pods",
+    "url": "https://github.com/superultrainc/pods",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-11-27T00:55:00Z",
+    "stars": 355,
+    "name": "fzakaria/tabernetes",
+    "url": "https://github.com/fzakaria/tabernetes",
+    "lang": "Go",
+    "desc": "A Kubernetes cluster whose nodes are browser tabs"
+  },
+  {
+    "createdAt": "2026-12-01T09:45:30Z",
+    "stars": 346,
+    "name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "lang": "Jupyter Notebook",
+    "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+  },
+  {
+    "createdAt": "2026-12-01T19:40:17Z",
+    "stars": 338,
+    "name": "seeARMS/keystone",
+    "url": "https://github.com/seeARMS/keystone",
+    "lang": "Python",
+    "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+  },
+  {
+    "createdAt": "2026-11-28T15:33:37Z",
+    "stars": 337,
+    "name": "syncproxybyte/crystaldiskinfo-pro",
+    "url": "https://github.com/syncproxybyte/crystaldiskinfo-pro",
+    "lang": "Rust",
+    "desc": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your files."
+  },
+  {
+    "createdAt": "2026-11-28T16:51:24Z",
+    "stars": 336,
+    "name": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+    "url": "https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7",
+    "lang": "Rust",
+    "desc": "Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands for precise tonal control in music production."
+  },
+  {
+    "createdAt": "2026-12-01T20:21:49Z",
+    "stars": 336,
+    "name": "SandBar-developer/VIctory-SandBar",
+    "url": "https://github.com/SandBar-developer/VIctory-SandBar",
+    "lang": "Rust",
+    "desc": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)"
+  }
+]
