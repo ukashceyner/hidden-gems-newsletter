@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-05T11:09:19Z",
+    "stars": 14918,
+    "name": "larpcity/larp",
+    "url": "https://github.com/larpcity/larp",
+    "lang": "HLSL",
+    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+  },
+  {
+    "createdAt": "2026-12-06T05:12:35Z",
+    "stars": 5463,
+    "name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "lang": "JavaScript",
+    "desc": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+    "createdAt": "2026-12-08T10:52:45Z",
+    "stars": 4042,
+    "name": "RitOnchain/awesome-claude-trading",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "lang": "Python",
+    "desc": "Curated list of awesome Claude trading resources."
+  },
+  {
+    "createdAt": "2026-12-09T12:52:57Z",
+    "stars": 3057,
+    "name": "tiann/iDroid",
+    "url": "https://github.com/tiann/iDroid",
+    "lang": "C++",
+    "desc": "Open an app. You're in iOS."
+  },
+  {
+    "createdAt": "2026-12-05T06:13:39Z",
+    "stars": 2761,
+    "name": "MiniMax-AI/MFlashKV",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "lang": "C++",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-05T14:06:06Z",
+    "stars": 2577,
+    "name": "Covex-Code/covex-neuron",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "lang": "Python",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-04T00:52:37Z",
+    "stars": 2331,
+    "name": "xikhar/pixelcore",
+    "url": "https://github.com/xikhar/pixelcore",
+    "lang": "JavaScript",
+    "desc": "An Agent Skill for making pixel art games and animations"
+  },
+  {
+    "createdAt": "2026-12-07T06:58:03Z",
+    "stars": 1969,
+    "name": "sai2fast/zword",
+    "url": "https://github.com/sai2fast/zword",
+    "lang": "Rust",
+    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+  },
+  {
+    "createdAt": "2026-12-06T10:15:16Z",
+    "stars": 1769,
+    "name": "QwinkleTee/fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "lang": "Rust",
+    "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+  },
+  {
+    "createdAt": "2026-12-06T02:37:02Z",
+    "stars": 1681,
+    "name": "atomsprout/vphone-windows",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "lang": "Swift",
+    "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+  },
+  {
+    "createdAt": "2026-12-09T22:03:13Z",
+    "stars": 1541,
+    "name": "51bodila/quant-trading-math",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "lang": "Python",
+    "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+  },
+  {
+    "createdAt": "2026-12-04T17:14:54Z",
+    "stars": 1493,
+    "name": "google-deepmind/formal-papers",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "lang": "Lean",
+    "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+  },
+  {
+    "createdAt": "2026-12-04T11:00:47Z",
+    "stars": 1441,
+    "name": "datawhalechina/how-agentic",
+    "url": "https://github.com/datawhalechina/how-agentic",
+    "lang": "Python",
+    "desc": "📚 《从零开始设计智能体》"
+  },
+  {
+    "createdAt": "2026-12-07T01:16:07Z",
+    "stars": 1421,
+    "name": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "lang": "",
+    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+  },
+  {
+    "createdAt": "2026-12-03T07:05:26Z",
+    "stars": 1269,
+    "name": "MiniMax-AI/MiniMax-M4",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "lang": "",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-03T15:07:52Z",
+    "stars": 1269,
+    "name": "RX-003/g1-multiline-research",
+    "url": "https://github.com/RX-003/g1-multiline-research",
+    "lang": "Python",
+    "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
+  },
+  {
+    "createdAt": "2026-12-07T12:41:56Z",
+    "stars": 1179,
+    "name": "shengshu-ai/Vidu-S3",
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
+    "lang": "Python",
+    "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+  },
+  {
+    "createdAt": "2026-12-03T19:33:16Z",
+    "stars": 1176,
+    "name": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "lang": "Rust",
+    "desc": "Blender MCP, in Rust. 20x faster tool calls."
+  },
+  {
+    "createdAt": "2026-12-03T00:52:13Z",
+    "stars": 1107,
+    "name": "nvdriver/nvdriver-windows",
+    "url": "https://github.com/nvdriver/nvdriver-windows",
+    "lang": "Rust",
+    "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+  },
+  {
+    "createdAt": "2026-12-06T06:16:11Z",
+    "stars": 1028,
+    "name": "Aditya1404Sal/wasmdroid",
+    "url": "https://github.com/Aditya1404Sal/wasmdroid",
+    "lang": "JavaScript",
+    "desc": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+  },
+  {
+    "createdAt": "2026-12-05T08:21:46Z",
+    "stars": 1019,
+    "name": "BilibiliSponsorBlock/plugin",
+    "url": "https://github.com/BilibiliSponsorBlock/plugin",
+    "lang": "TypeScript",
+    "desc": "小电视空降助手（Re 复活版？）"
+  },
+  {
+    "createdAt": "2026-12-09T12:17:22Z",
+    "stars": 981,
+    "name": "Misakago/langcore-live2d-studio",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "lang": "TypeScript",
+    "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+  },
+  {
+    "createdAt": "2026-12-04T07:40:42Z",
+    "stars": 980,
+    "name": "DimitriFourny/vibeOS",
+    "url": "https://github.com/DimitriFourny/vibeOS",
+    "lang": "Rust",
+    "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+  },
+  {
+    "createdAt": "2026-12-03T11:33:09Z",
+    "stars": 821,
+    "name": "sarvarbekabdupattoyev/dictator-win",
+    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "lang": "Python",
+    "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+  },
+  {
+    "createdAt": "2026-12-08T20:33:54Z",
+    "stars": 802,
+    "name": "bunnymarcus/nano-banana-3-api",
+    "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+    "lang": "Python",
+    "desc": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
+  },
+  {
+    "createdAt": "2026-12-04T04:57:01Z",
+    "stars": 792,
+    "name": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "lang": "Typst",
+    "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT."
+  },
+  {
+    "createdAt": "2026-12-09T09:17:43Z",
+    "stars": 781,
+    "name": "facebookresearch/universal-brain",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "lang": "Jupyter Notebook",
+    "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+  },
+  {
+    "createdAt": "2026-12-04T16:03:58Z",
+    "stars": 751,
+    "name": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "lang": "Python",
+    "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD"
+  },
+  {
+    "createdAt": "2026-12-05T01:34:25Z",
+    "stars": 742,
+    "name": "vercel-labs/tui",
+    "url": "https://github.com/vercel-labs/tui",
+    "lang": "TypeScript",
+    "desc": "Fast terminal apps in TypeScript, compiled to native"
+  },
+  {
+    "createdAt": "2026-12-07T11:16:52Z",
+    "stars": 714,
+    "name": "onuncapca1973/patchmind-free-api-for-blender",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "lang": "",
+    "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
+  },
+  {
+    "createdAt": "2026-12-07T11:49:18Z",
+    "stars": 696,
+    "name": "righrasliastif1987/quadsmith",
+    "url": "https://github.com/righrasliastif1987/quadsmith",
+    "lang": "",
+    "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
+  },
+  {
+    "createdAt": "2026-12-07T11:15:48Z",
+    "stars": 679,
+    "name": "bigedpauprof1983/commonvault",
+    "url": "https://github.com/bigedpauprof1983/commonvault",
+    "lang": "",
+    "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p"
+  },
+  {
+    "createdAt": "2026-12-07T22:52:50Z",
+    "stars": 668,
+    "name": "DominikScholz/walzer",
+    "url": "https://github.com/DominikScholz/walzer",
+    "lang": "TypeScript",
+    "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed."
+  },
+  {
+    "createdAt": "2026-12-06T18:08:40Z",
+    "stars": 659,
+    "name": "bruceblay/materia-ui",
+    "url": "https://github.com/bruceblay/materia-ui",
+    "lang": "TypeScript",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-05T13:20:47Z",
+    "stars": 631,
+    "name": "suyash-singh101/fast-dpdfnet",
+    "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+    "lang": "Python",
+    "desc": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement"
+  },
+  {
+    "createdAt": "2026-12-08T11:07:44Z",
+    "stars": 611,
+    "name": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "lang": "Rust",
+    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
+    "createdAt": "2026-12-06T21:12:44Z",
+    "stars": 606,
+    "name": "skuza-oss/vodka",
+    "url": "https://github.com/skuza-oss/vodka",
+    "lang": "HLSL",
+    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+  },
+  {
+    "createdAt": "2026-12-05T15:49:17Z",
+    "stars": 582,
+    "name": "PIE-xu/WCDuoGlass",
+    "url": "https://github.com/PIE-xu/WCDuoGlass",
+    "lang": "Objective-C",
+    "desc": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。"
+  },
+  {
+    "createdAt": "2026-12-08T11:59:52Z",
+    "stars": 551,
+    "name": "weightspacelabs/theta",
+    "url": "https://github.com/weightspacelabs/theta",
+    "lang": "Python",
+    "desc": "Theta - a foundation model of neural networks"
+  },
+  {
+    "createdAt": "2026-12-04T14:37:25Z",
+    "stars": 496,
+    "name": "facebookresearch/loopmap",
+    "url": "https://github.com/facebookresearch/loopmap",
+    "lang": "Python",
+    "desc": "LoopMap: Structure-from-Motion by Looping a Feedforward Transformer"
+  },
+  {
+    "createdAt": "2026-12-05T15:53:49Z",
+    "stars": 494,
+    "name": "coytx/gora",
+    "url": "https://github.com/coytx/gora",
+    "lang": "TypeScript",
+    "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia."
+  },
+  {
+    "createdAt": "2026-12-03T14:48:55Z",
+    "stars": 493,
+    "name": "roboterax/Fast-RUA",
+    "url": "https://github.com/roboterax/Fast-RUA",
+    "lang": "Python",
+    "desc": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent"
+  },
+  {
+    "createdAt": "2026-12-03T13:48:29Z",
+    "stars": 490,
+    "name": "zhiran233/bitcoin-quantum-resilience",
+    "url": "https://github.com/zhiran233/bitcoin-quantum-resilience",
+    "lang": "Python",
+    "desc": "Post-quantum BTC transaction authorization using P2MR and ML-DSA-65"
+  },
+  {
+    "createdAt": "2026-12-06T09:03:55Z",
+    "stars": 478,
+    "name": "huami1314/WCLab",
+    "url": "https://github.com/huami1314/WCLab",
+    "lang": "Swift",
+    "desc": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱"
+  },
+  {
+    "createdAt": "2026-12-06T01:59:27Z",
+    "stars": 466,
+    "name": "traumzip/Ounce2NX",
+    "url": "https://github.com/traumzip/Ounce2NX",
+    "lang": "C",
+    "desc": "Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you."
+  },
+  {
+    "createdAt": "2026-12-05T17:10:52Z",
+    "stars": 461,
+    "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+    "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+    "lang": "TypeScript",
+    "desc": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0"
+  },
+  {
+    "createdAt": "2026-12-04T00:10:37Z",
+    "stars": 457,
+    "name": "igorsyrbu/openboard",
+    "url": "https://github.com/igorsyrbu/openboard",
+    "lang": "Swift",
+    "desc": "A native macOS project management tool"
+  },
+  {
+    "createdAt": "2026-12-04T16:13:10Z",
+    "stars": 455,
+    "name": "viante-ai/free-face-recognition",
+    "url": "https://github.com/viante-ai/free-face-recognition",
+    "lang": "Python",
+    "desc": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition"
+  },
+  {
+    "createdAt": "2026-12-07T00:41:53Z",
+    "stars": 440,
+    "name": "VoiceStudio-Labs/VoiceStudio",
+    "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+    "lang": "Python",
+    "desc": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here."
+  },
+  {
+    "createdAt": "2026-12-07T13:26:06Z",
+    "stars": 421,
+    "name": "LoreanXavier/WinCompositorGuard",
+    "url": "https://github.com/LoreanXavier/WinCompositorGuard",
+    "lang": "C++",
+    "desc": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal"
+  }
+]
