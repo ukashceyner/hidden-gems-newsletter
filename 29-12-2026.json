@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-24T22:29:12Z",
+    "stars": 10875,
+    "name": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+  },
+  {
+    "createdAt": "2026-12-24T12:09:19Z",
+    "stars": 7771,
+    "name": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+  },
+  {
+    "createdAt": "2026-12-25T22:13:37Z",
+    "stars": 6059,
+    "name": "anomalyco/bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc": "A code-first film studio written in Blood"
+  },
+  {
+    "createdAt": "2026-12-25T22:36:33Z",
+    "stars": 4359,
+    "name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
+    "createdAt": "2026-12-26T18:25:56Z",
+    "stars": 2815,
+    "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "lang": "",
+    "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
+  },
+  {
+    "createdAt": "2026-12-23T04:35:10Z",
+    "stars": 2595,
+    "name": "LiteLoaderCC/LiteloaderCC",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "lang": "JavaScript",
+    "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+  },
+  {
+    "createdAt": "2026-12-24T10:10:00Z",
+    "stars": 1958,
+    "name": "canaone-ca/canada-one",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "lang": "JavaScript",
+    "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
+  },
+  {
+    "createdAt": "2026-12-25T16:00:50Z",
+    "stars": 1948,
+    "name": "rysana-os/ftlc",
+    "url": "https://github.com/rysana-os/ftlc",
+    "lang": "C++",
+    "desc": "FTLC is a C and C++ compiler"
+  },
+  {
+    "createdAt": "2026-12-26T01:02:34Z",
+    "stars": 1789,
+    "name": "everettjf/PocketNT",
+    "url": "https://github.com/everettjf/PocketNT",
+    "lang": "C++",
+    "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+  },
+  {
+    "createdAt": "2026-12-25T02:53:11Z",
+    "stars": 1517,
+    "name": "brocketdesign/cat-cursor",
+    "url": "https://github.com/brocketdesign/cat-cursor",
+    "lang": "Swift",
+    "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+  },
+  {
+    "createdAt": "2026-12-23T12:08:43Z",
+    "stars": 1496,
+    "name": "cihataykas/talktofit-3d-exercises",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "lang": "Python",
+    "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
+  },
+  {
+    "createdAt": "2026-12-24T01:17:11Z",
+    "stars": 1261,
+    "name": "adaptyteam/paywall-expert",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+  },
+  {
+    "createdAt": "2026-12-22T00:14:01Z",
+    "stars": 1246,
+    "name": "khang99kl/ai-pentest",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "lang": "Python",
+    "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。"
+  },
+  {
+    "createdAt": "2026-12-23T07:48:23Z",
+    "stars": 1149,
+    "name": "imetn/homelab-os",
+    "url": "https://github.com/imetn/homelab-os",
+    "lang": "Go",
+    "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+  },
+  {
+    "createdAt": "2026-12-25T01:54:16Z",
+    "stars": 1117,
+    "name": "Symbolia-Assurance/hybrid-cls-v2",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "lang": "Python",
+    "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+  },
+  {
+    "createdAt": "2026-12-25T23:54:20Z",
+    "stars": 1080,
+    "name": "Revealer-team/Terminus",
+    "url": "https://github.com/Revealer-team/Terminus",
+    "lang": "Objective-C",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-22T23:17:36Z",
+    "stars": 1058,
+    "name": "erfanzar/inferrax",
+    "url": "https://github.com/erfanzar/inferrax",
+    "lang": "Rust",
+    "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
+  },
+  {
+    "createdAt": "2026-12-23T18:23:32Z",
+    "stars": 1056,
+    "name": "geliatikah/robrun",
+    "url": "https://github.com/geliatikah/robrun",
+    "lang": "CSS",
+    "desc": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."
+  },
+  {
+    "createdAt": "2026-12-28T16:09:11Z",
+    "stars": 1043,
+    "name": "Lavenderbytreat/Lossless-Scaling-Desktop",
+    "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+    "lang": "HTML",
+    "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+  },
+  {
+    "createdAt": "2026-12-24T15:28:49Z",
+    "stars": 962,
+    "name": "AgentlyLabs/OpenFactory",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "lang": "JavaScript",
+    "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions."
+  },
+  {
+    "createdAt": "2026-12-23T22:15:33Z",
+    "stars": 960,
+    "name": "zeeekh35k/deepseek-pojia",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "lang": "Python",
+    "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
+  },
+  {
+    "createdAt": "2026-12-23T17:13:21Z",
+    "stars": 942,
+    "name": "devzeroo/PacketTriage",
+    "url": "https://github.com/devzeroo/PacketTriage",
+    "lang": "JavaScript",
+    "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser."
+  },
+  {
+    "createdAt": "2026-12-26T03:51:49Z",
+    "stars": 926,
+    "name": "andrewtdiz/anime-pilot",
+    "url": "https://github.com/andrewtdiz/anime-pilot",
+    "lang": "TypeScript",
+    "desc": "An anime character built from code in Clay Engine"
+  },
+  {
+    "createdAt": "2026-12-22T23:08:52Z",
+    "stars": 861,
+    "name": "gwevans/skills",
+    "url": "https://github.com/gwevans/skills",
+    "lang": "",
+    "desc": "Skills for coding agents"
+  },
+  {
+    "createdAt": "2026-12-24T02:22:39Z",
+    "stars": 827,
+    "name": "perfree/deskglaze",
+    "url": "https://github.com/perfree/deskglaze",
+    "lang": "Rust",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-22T08:07:57Z",
+    "stars": 811,
+    "name": "ConnorAILaurent/PawMuse",
+    "url": "https://github.com/ConnorAILaurent/PawMuse",
+    "lang": "",
+    "desc": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）"
+  },
+  {
+    "createdAt": "2026-12-28T04:20:34Z",
+    "stars": 806,
+    "name": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "lang": "C",
+    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+  },
+  {
+    "createdAt": "2026-12-22T21:23:53Z",
+    "stars": 797,
+    "name": "Reukix/Reloc2",
+    "url": "https://github.com/Reukix/Reloc2",
+    "lang": "Go",
+    "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy"
+  },
+  {
+    "createdAt": "2026-12-26T01:12:21Z",
+    "stars": 781,
+    "name": "ashhart/HKV",
+    "url": "https://github.com/ashhart/HKV",
+    "lang": "Python",
+    "desc": "HorizonKV"
+  },
+  {
+    "createdAt": "2026-12-22T22:20:32Z",
+    "stars": 773,
+    "name": "context-dot-dev/slopsans",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "lang": "Python",
+    "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser."
+  },
+  {
+    "createdAt": "2026-12-22T11:17:45Z",
+    "stars": 764,
+    "name": "oy-ai/konyok",
+    "url": "https://github.com/oy-ai/konyok",
+    "lang": "Rust",
+    "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP."
+  },
+  {
+    "createdAt": "2026-12-24T21:01:54Z",
+    "stars": 727,
+    "name": "Het-Bhavsar/loop0",
+    "url": "https://github.com/Het-Bhavsar/loop0",
+    "lang": "C",
+    "desc": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK."
+  },
+  {
+    "createdAt": "2026-12-26T03:44:53Z",
+    "stars": 723,
+    "name": "Ping-2o/lara-f2",
+    "url": "https://github.com/Ping-2o/lara-f2",
+    "lang": "Objective-C",
+    "desc": "lara customization toolbox ported to the ANE kernel R/W exploit."
+  },
+  {
+    "createdAt": "2026-12-23T07:20:41Z",
+    "stars": 703,
+    "name": "zidhuship/silvex",
+    "url": "https://github.com/zidhuship/silvex",
+    "lang": "Swift",
+    "desc": "A game launcher for Apple Silicon."
+  },
+  {
+    "createdAt": "2026-12-23T04:07:08Z",
+    "stars": 695,
+    "name": "sherwinvishesh/bungee",
+    "url": "https://github.com/sherwinvishesh/bungee",
+    "lang": "TypeScript",
+    "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back."
+  },
+  {
+    "createdAt": "2026-12-22T22:08:04Z",
+    "stars": 679,
+    "name": "OnlyTerp/TerpPilot",
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "lang": "Python",
+    "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+  },
+  {
+    "createdAt": "2026-12-22T10:16:06Z",
+    "stars": 672,
+    "name": "realMatthewhsu/folkbench-mcp",
+    "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+    "lang": "TypeScript",
+    "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。"
+  },
+  {
+    "createdAt": "2026-12-25T15:26:17Z",
+    "stars": 670,
+    "name": "AliSharjeell/BUADive",
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "lang": "Rust",
+    "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
+  },
+  {
+    "createdAt": "2026-12-25T17:10:03Z",
+    "stars": 661,
+    "name": "samyin999/busy-clawd",
+    "url": "https://github.com/samyin999/busy-clawd",
+    "lang": "TypeScript",
+    "desc": "A small Clawd on Claude Code's message box who acts out what Claude is doing"
+  },
+  {
+    "createdAt": "2026-12-27T20:51:38Z",
+    "stars": 661,
+    "name": "EddizEge/nobody",
+    "url": "https://github.com/EddizEge/nobody",
+    "lang": "TypeScript",
+    "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans."
+  },
+  {
+    "createdAt": "2026-12-28T07:09:24Z",
+    "stars": 638,
+    "name": "farrashaykar/not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "lang": "JavaScript",
+    "desc": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required."
+  },
+  {
+    "createdAt": "2026-12-26T19:43:08Z",
+    "stars": 626,
+    "name": "saieno/FF6-HD2D",
+    "url": "https://github.com/saieno/FF6-HD2D",
+    "lang": "",
+    "desc": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM."
+  },
+  {
+    "createdAt": "2026-12-24T22:23:31Z",
+    "stars": 617,
+    "name": "Abomination81/magic-scraper",
+    "url": "https://github.com/Abomination81/magic-scraper",
+    "lang": "Python",
+    "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections."
+  },
+  {
+    "createdAt": "2026-12-23T06:08:00Z",
+    "stars": 616,
+    "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+    "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+    "lang": "",
+    "desc": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519)."
+  },
+  {
+    "createdAt": "2026-12-24T18:57:14Z",
+    "stars": 611,
+    "name": "eymenhuda/elnino-autoloader",
+    "url": "https://github.com/eymenhuda/elnino-autoloader",
+    "lang": "JavaScript",
+    "desc": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42"
+  },
+  {
+    "createdAt": "2026-12-23T06:18:49Z",
+    "stars": 601,
+    "name": "owencherry/CVE-2026-142748-Defender",
+    "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+    "lang": "",
+    "desc": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments."
+  },
+  {
+    "createdAt": "2026-12-22T17:31:02Z",
+    "stars": 585,
+    "name": "cscsearching/ai-api-price-calculator",
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "lang": "JavaScript",
+    "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。"
+  },
+  {
+    "createdAt": "2026-12-23T22:16:27Z",
+    "stars": 583,
+    "name": "hawerjamon/gpt-pojia",
+    "url": "https://github.com/hawerjamon/gpt-pojia",
+    "lang": "Python",
+    "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。"
+  },
+  {
+    "createdAt": "2026-12-22T12:26:36Z",
+    "stars": 580,
+    "name": "Fenix46/kstuff-ng-14.xx",
+    "url": "https://github.com/Fenix46/kstuff-ng-14.xx",
+    "lang": "C",
+    "desc": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)"
+  },
+  {
+    "createdAt": "2026-12-25T23:05:16Z",
+    "stars": 573,
+    "name": "Keven-Crick/esp32-space-observatory",
+    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+    "lang": "Python",
+    "desc": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com."
+  }
+]
