@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-24T22:29:12Z",
+    "stars": 13271,
+    "name": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "lang": "Rust",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+  },
+  {
+    "createdAt": "2026-12-24T12:09:19Z",
+    "stars": 8288,
+    "name": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "lang": "Go",
+    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+  },
+  {
+    "createdAt": "2026-12-25T22:13:37Z",
+    "stars": 7773,
+    "name": "anomalyco/bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "lang": "C",
+    "desc": "A code-first film studio written in Blood"
+  },
+  {
+    "createdAt": "2026-12-25T22:36:33Z",
+    "stars": 5550,
+    "name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "lang": "JavaScript",
+    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
+    "createdAt": "2026-12-28T04:20:34Z",
+    "stars": 3713,
+    "name": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "lang": "Rust",
+    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+  },
+  {
+    "createdAt": "2026-12-26T01:02:34Z",
+    "stars": 3405,
+    "name": "everettjf/PocketNT",
+    "url": "https://github.com/everettjf/PocketNT",
+    "lang": "C++",
+    "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+  },
+  {
+    "createdAt": "2026-12-28T08:05:24Z",
+    "stars": 2722,
+    "name": "NarYuki/Droidmony",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "lang": "Kotlin",
+    "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+  },
+  {
+    "createdAt": "2026-12-29T06:10:22Z",
+    "stars": 2537,
+    "name": "constantterm/gln",
+    "url": "https://github.com/constantterm/gln",
+    "lang": "Lean",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-25T16:00:50Z",
+    "stars": 2161,
+    "name": "rysana-os/ftlc",
+    "url": "https://github.com/rysana-os/ftlc",
+    "lang": "C++",
+    "desc": "FTLC is a C and C++ compiler"
+  },
+  {
+    "createdAt": "2026-12-29T09:47:29Z",
+    "stars": 2126,
+    "name": "andrew-babo/gflow4ai",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "lang": "TypeScript",
+    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+  },
+  {
+    "createdAt": "2026-12-30T17:21:59Z",
+    "stars": 2105,
+    "name": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "lang": "Python",
+    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+  },
+  {
+    "createdAt": "2026-12-24T10:10:00Z",
+    "stars": 1954,
+    "name": "canaone-ca/canada-one",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "lang": "JavaScript",
+    "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
+  },
+  {
+    "createdAt": "2026-12-25T02:53:11Z",
+    "stars": 1744,
+    "name": "brocketdesign/cat-cursor",
+    "url": "https://github.com/brocketdesign/cat-cursor",
+    "lang": "Swift",
+    "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+  },
+  {
+    "createdAt": "2026-12-24T15:28:49Z",
+    "stars": 1352,
+    "name": "AgentlyLabs/OpenFactory",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "lang": "JavaScript",
+    "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions."
+  },
+  {
+    "createdAt": "2026-12-25T15:26:17Z",
+    "stars": 1312,
+    "name": "AliSharjeell/BUADive",
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "lang": "Rust",
+    "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
+  },
+  {
+    "createdAt": "2026-12-24T01:17:11Z",
+    "stars": 1281,
+    "name": "adaptyteam/paywall-expert",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "lang": "Python",
+    "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+  },
+  {
+    "createdAt": "2026-12-26T03:51:49Z",
+    "stars": 1265,
+    "name": "andrewtdiz/anime-pilot",
+    "url": "https://github.com/andrewtdiz/anime-pilot",
+    "lang": "TypeScript",
+    "desc": "An anime character built from code in Clay Engine"
+  },
+  {
+    "createdAt": "2026-12-25T23:54:20Z",
+    "stars": 1181,
+    "name": "Revealer-team/Terminus",
+    "url": "https://github.com/Revealer-team/Terminus",
+    "lang": "Objective-C",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-30T18:40:25Z",
+    "stars": 1154,
+    "name": "Spynovastaple/Lossless-Scaling-Desktop",
+    "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+    "lang": "HTML",
+    "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+  },
+  {
+    "createdAt": "2026-12-25T01:54:16Z",
+    "stars": 1151,
+    "name": "Symbolia-Assurance/hybrid-cls-v2",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "lang": "Python",
+    "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+  },
+  {
+    "createdAt": "2026-12-27T20:51:38Z",
+    "stars": 1149,
+    "name": "EddizEge/nobody",
+    "url": "https://github.com/EddizEge/nobody",
+    "lang": "TypeScript",
+    "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans."
+  },
+  {
+    "createdAt": "2026-12-28T08:46:30Z",
+    "stars": 1080,
+    "name": "WindySha/WinDroid",
+    "url": "https://github.com/WindySha/WinDroid",
+    "lang": "C++",
+    "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
+  },
+  {
+    "createdAt": "2026-12-24T02:22:39Z",
+    "stars": 1014,
+    "name": "perfree/deskglaze",
+    "url": "https://github.com/perfree/deskglaze",
+    "lang": "Rust",
+    "desc": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32."
+  },
+  {
+    "createdAt": "2026-12-25T22:15:27Z",
+    "stars": 1004,
+    "name": "kklemon/gpucc",
+    "url": "https://github.com/kklemon/gpucc",
+    "lang": "Cuda",
+    "desc": "An experimental fully GPU-based C compiler"
+  },
+  {
+    "createdAt": "2026-12-26T03:44:53Z",
+    "stars": 887,
+    "name": "Ping-2o/lara-f2",
+    "url": "https://github.com/Ping-2o/lara-f2",
+    "lang": "Objective-C",
+    "desc": "lara customization toolbox ported to the ANE kernel R/W exploit."
+  },
+  {
+    "createdAt": "2026-12-28T21:47:40Z",
+    "stars": 886,
+    "name": "anomalyco/switchblade",
+    "url": "https://github.com/anomalyco/switchblade",
+    "lang": "C",
+    "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+  },
+  {
+    "createdAt": "2026-12-26T01:12:21Z",
+    "stars": 850,
+    "name": "ashhart/HKV",
+    "url": "https://github.com/ashhart/HKV",
+    "lang": "Python",
+    "desc": "HorizonKV"
+  },
+  {
+    "createdAt": "2026-12-28T20:59:58Z",
+    "stars": 834,
+    "name": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "lang": "JavaScript",
+    "desc": "Endless honeypot maze for AI attack agents"
+  },
+  {
+    "createdAt": "2026-12-24T21:01:54Z",
+    "stars": 786,
+    "name": "Het-Bhavsar/loop0",
+    "url": "https://github.com/Het-Bhavsar/loop0",
+    "lang": "C",
+    "desc": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK."
+  },
+  {
+    "createdAt": "2026-12-24T15:17:01Z",
+    "stars": 778,
+    "name": "Angelydapeely56/Mystify",
+    "url": "https://github.com/Angelydapeely56/Mystify",
+    "lang": "Rust",
+    "desc": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo."
+  },
+  {
+    "createdAt": "2026-12-30T10:28:40Z",
+    "stars": 771,
+    "name": "AffPapa/Kaban",
+    "url": "https://github.com/AffPapa/Kaban",
+    "lang": "Swift",
+    "desc": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included."
+  },
+  {
+    "createdAt": "2026-12-28T14:07:39Z",
+    "stars": 766,
+    "name": "SandAI-org/MAGI-2",
+    "url": "https://github.com/SandAI-org/MAGI-2",
+    "lang": "Python",
+    "desc": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)"
+  },
+  {
+    "createdAt": "2026-12-25T23:05:16Z",
+    "stars": 756,
+    "name": "Keven-Crick/esp32-space-observatory",
+    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+    "lang": "Python",
+    "desc": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com."
+  },
+  {
+    "createdAt": "2026-12-24T18:57:14Z",
+    "stars": 723,
+    "name": "eymenhuda/elnino-autoloader",
+    "url": "https://github.com/eymenhuda/elnino-autoloader",
+    "lang": "JavaScript",
+    "desc": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42"
+  },
+  {
+    "createdAt": "2026-12-26T19:43:08Z",
+    "stars": 718,
+    "name": "saieno/FF6-HD2D",
+    "url": "https://github.com/saieno/FF6-HD2D",
+    "lang": "",
+    "desc": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM."
+  },
+  {
+    "createdAt": "2026-12-25T17:10:03Z",
+    "stars": 718,
+    "name": "samyin999/busy-clawd",
+    "url": "https://github.com/samyin999/busy-clawd",
+    "lang": "TypeScript",
+    "desc": "A small Clawd on Claude Code's message box who acts out what Claude is doing"
+  },
+  {
+    "createdAt": "2026-12-24T00:31:03Z",
+    "stars": 667,
+    "name": "erkamyaman/blood-native",
+    "url": "https://github.com/erkamyaman/blood-native",
+    "lang": "TypeScript",
+    "desc": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native."
+  },
+  {
+    "createdAt": "2026-12-28T07:09:24Z",
+    "stars": 665,
+    "name": "farrashaykar/not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "lang": "JavaScript",
+    "desc": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required."
+  },
+  {
+    "createdAt": "2026-12-29T07:53:03Z",
+    "stars": 652,
+    "name": "stlin256/paper-broadside",
+    "url": "https://github.com/stlin256/paper-broadside",
+    "lang": "Python",
+    "desc": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry"
+  },
+  {
+    "createdAt": "2026-12-29T09:18:25Z",
+    "stars": 642,
+    "name": "Hyori14/Test",
+    "url": "https://github.com/Hyori14/Test",
+    "lang": "",
+    "desc": ""
+  },
+  {
+    "createdAt": "2026-12-24T22:23:31Z",
+    "stars": 635,
+    "name": "Abomination81/magic-scraper",
+    "url": "https://github.com/Abomination81/magic-scraper",
+    "lang": "Python",
+    "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections."
+  },
+  {
+    "createdAt": "2026-12-25T02:58:40Z",
+    "stars": 631,
+    "name": "SenmuuuuW/dsh-Grind",
+    "url": "https://github.com/SenmuuuuW/dsh-Grind",
+    "lang": "TypeScript",
+    "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。"
+  },
+  {
+    "createdAt": "2026-12-28T18:16:03Z",
+    "stars": 626,
+    "name": "every-app/openhawk",
+    "url": "https://github.com/every-app/openhawk",
+    "lang": "TypeScript",
+    "desc": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source."
+  },
+  {
+    "createdAt": "2026-12-25T04:56:32Z",
+    "stars": 603,
+    "name": "Motionsites-AI/cinematic-scroll",
+    "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+    "lang": "JavaScript",
+    "desc": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites."
+  },
+  {
+    "createdAt": "2026-12-24T03:18:41Z",
+    "stars": 581,
+    "name": "lukaizj/prompt-gallery",
+    "url": "https://github.com/lukaizj/prompt-gallery",
+    "lang": "JavaScript",
+    "desc": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊"
+  },
+  {
+    "createdAt": "2026-12-29T10:14:30Z",
+    "stars": 567,
+    "name": "s-kris/transfuse",
+    "url": "https://github.com/s-kris/transfuse",
+    "lang": "Python",
+    "desc": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood."
+  },
+  {
+    "createdAt": "2026-12-26T03:18:04Z",
+    "stars": 564,
+    "name": "kolbicz/Cyanide-terminus",
+    "url": "https://github.com/kolbicz/Cyanide-terminus",
+    "lang": "Objective-C",
+    "desc": "Cyanide 2.0, powered by Terminus. An open-source tweak runner and system customization toolkit for iOS 27.0-27.2.1, featuring SpringBoard tweaks, theming and advanced system utilities without requiring a jailbreak."
+  },
+  {
+    "createdAt": "2026-12-26T20:44:35Z",
+    "stars": 562,
+    "name": "jotage0410/genealogia-brasil",
+    "url": "https://github.com/jotage0410/genealogia-brasil",
+    "lang": "Python",
+    "desc": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui."
+  },
+  {
+    "createdAt": "2026-12-29T07:20:14Z",
+    "stars": 547,
+    "name": "mino-minomushi/NatuPy",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "lang": "Python",
+    "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+  },
+  {
+    "createdAt": "2026-12-28T07:32:55Z",
+    "stars": 545,
+    "name": "kevinzhow/mili-tts",
+    "url": "https://github.com/kevinzhow/mili-tts",
+    "lang": "Python",
+    "desc": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF"
+  }
+]
